@@ -1,0 +1,246 @@
+{
+  "studentDetails": [
+    {
+      "fullname": "Clara Bennett",
+      "Class": "11A",
+      "id": "kDvHk6rsvnY"
+    },
+    {
+      "fullname": "Diya Menon",
+      "Class": "11A",
+      "id": "U8Vdfqw9cMo"
+    },
+    {
+      "fullname": "Luke Turner",
+      "Class": "11A",
+      "id": "62OEer59Xow"
+    },
+    {
+      "fullname": "Thomas Harrison",
+      "Class": "11B",
+      "id": "7faVNKBSC-8"
+    },
+    {
+      "fullname": "Jack Cooper",
+      "Class": "11B",
+      "id": "nv4fPK3p6cw"
+    },
+    {
+      "fullname": "Ryan Murphy",
+      "Class": "12A",
+      "id": "E1Z9ns_v27I"
+    },
+    {
+      "fullname": "Rachel Foster",
+      "Class": "12A",
+      "id": "hmWeFma3uSk"
+    },
+    {
+      "fullname": "Laura Hayes",
+      "Class": "12A",
+      "id": "ZVWIngmKK5U"
+    },
+    {
+      "fullname": "Maya Patel",
+      "Class": "11A",
+      "id": "yFhobDKR6iY"
+    },
+    {
+      "fullname": "Ethan Brooks",
+      "Class": "11B",
+      "id": "uJ7WzorkUaY"
+    },
+    {
+      "fullname": "Kavya Pillai",
+      "Class": "11B",
+      "id": "l0pkYHpxoYw"
+    },
+    {
+      "fullname": "Grace Thomas ",
+      "Class": "12A",
+      "id": "kKeUPVqfaUw"
+    },
+    {
+      "fullname": "Daniel Clarke",
+      "Class": "12B",
+      "id": "9qNQtO6mr4o"
+    },
+    {
+      "fullname": "James Sullivan",
+      "Class": "12B",
+      "id": "A_bmsYzz4HA"
+    },
+    {
+      "fullname": "Emily Foster",
+      "Class": "12B",
+      "id": "RtbD5pvRxRw"
+    },
+    {
+      "fullname": "Eleanor Brooks",
+      "Class": "12B",
+      "id": "YWbpbC9XhRE"
+    }
+  ],
+  "attendance": [
+    {
+      "division": "11A",
+      "present": [
+        "Clara Bennett",
+        "Luke Turner"
+      ],
+      "absent": [
+        "Diya Menon"
+      ],
+      "subject": "Mathematics",
+      "hour": "1",
+      "date": "2026-11-19",
+      "id": "vkak-PmQZmI"
+    },
+    {
+      "division": "11B",
+      "present": [
+        "Thomas Harrison",
+        "Jack Cooper"
+      ],
+      "absent": [],
+      "subject": "Mathematics",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "LvYlvqui7Cs"
+    },
+    {
+      "division": "12A",
+      "present": [
+        "Ryan Murphy",
+        "Laura Hayes"
+      ],
+      "absent": [
+        "Rachel Foster"
+      ],
+      "subject": "English",
+      "hour": "1",
+      "date": "2026-11-26",
+      "id": "p7IdYo0Cdtw"
+    },
+    {
+      "division": "12B",
+      "present": [
+        "Daniel Clarke",
+        "James Sullivan",
+        "Emily Foster"
+      ],
+      "absent": [
+        "Eleanor Brooks"
+      ],
+      "subject": "English",
+      "hour": "1",
+      "date": "2026-11-26",
+      "id": "JQjbU9ru6jk"
+    },
+    {
+      "division": "12B",
+      "present": [
+        "Daniel Clarke"
+      ],
+      "absent": [
+        "James Sullivan",
+        "Emily Foster",
+        "Eleanor Brooks"
+      ],
+      "subject": "Information Technology (IT)",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "Ba5wTeCQC0s"
+    },
+    {
+      "division": "12A",
+      "present": [
+        "Rachel Foster"
+      ],
+      "absent": [
+        "Ryan Murphy",
+        "Laura Hayes",
+        "Grace Thomas "
+      ],
+      "subject": "Mathematics",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "oPT6APDnLFs"
+    },
+    {
+      "division": "11B",
+      "present": [
+        "Thomas Harrison",
+        "Ethan Brooks",
+        "Kavya Pillai"
+      ],
+      "absent": [
+        "Jack Cooper"
+      ],
+      "subject": "Physics",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "p0TXWU3Mwvo"
+    },
+    {
+      "division": "11A",
+      "present": [
+        "Clara Bennett",
+        "Diya Menon",
+        "Luke Turner"
+      ],
+      "absent": [
+        "Maya Patel"
+      ],
+      "subject": "Chemistry",
+      "hour": "1",
+      "date": "2026-11-26",
+      "id": "IhEzLkpgtBg"
+    },
+    {
+      "division": "11A",
+      "present": [
+        "Clara Bennett",
+        "Diya Menon",
+        "Luke Turner",
+        "Maya Patel"
+      ],
+      "absent": [],
+      "subject": "Chemistry",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "ViC2zFDo7vQ"
+    },
+    {
+      "division": "11B",
+      "present": [
+        "Jack Cooper",
+        "Kavya Pillai"
+      ],
+      "absent": [
+        "Ethan Brooks",
+        "Thomas Harrison"
+      ],
+      "subject": "Mathematics",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "QCAXI9rYTM4"
+    },
+    {
+      "division": "11B",
+      "present": [
+        "Thomas Harrison"
+      ],
+      "absent": [
+        "Jack Cooper",
+        "Ethan Brooks",
+        "Kavya Pillai"
+      ],
+      "subject": "Mathematics",
+      "hour": "2",
+      "date": "2026-11-26",
+      "id": "qed60rdob0w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
