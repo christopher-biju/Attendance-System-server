@@ -241,6 +241,5 @@
       "date": "2026-11-26",
       "id": "qed60rdob0w"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
